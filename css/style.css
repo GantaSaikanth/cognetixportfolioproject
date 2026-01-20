@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+}
+.main-container {
+    height: auto;
+    background-image: linear-gradient(to right, #fff);
+}
+
+/* Navbar */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  top: 0;
+  background: #111;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-image {
+    height: 50px;
+    width: 50px;
+}
+.portfolio-heading {
+    font-family:Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 25px;
+    padding-left: 10px;
+}
+.links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.link-list-items {
+    list-style-type: none;
+    margin: 10px;
+}
+.anchor-el {
+    text-decoration: none;
+    color: white;
+}
+.about {
+    margin-top: 50px;
+    padding: 10px 20px;
+}
+.about-me-heading {
+    font-family: Arial;
+    font-size: 20px;
+    text-align: center;
+    text-decoration:underline;
+}
+.education-heading {
+    text-decoration:underline;
+}
+.about-paragraph {
+    font-family: "Roboto";
+    font-size: 20px;
+    text-align: center;
+}
+.skills-heading {
+    font-family: Arial;
+    font-size: 20px;
+    text-align: center;
+}
+.skill-cards {
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.skill {
+    background-color: aqua;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+}
+.about-sec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.about-sec img {
+    border-radius: 50%;
+    margin-right: 10px;
+    height: 300px;
+    width: 300px;
+}
+
+@media screen and (min-width: 768px) {
+    .about-sec {
+        flex-direction: row;
+    }
+}
+.skills {
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+.education-heading {
+    font-family: Arial;
+    font-size: 20px;
+    text-align: left;
+}
+
+.education-paragraph {
+     font-family: Arial;
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.projects {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+.project-cards {
+    background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin: 10px;
+  width: 100%;
+  height: 300px;
+  box-shadow: 4px 4px 16px 0px;
+}
+footer {
+  padding: 20px;
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 10px 20px;
+}
+.section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+}
+.contact-links {
+    font-size: 25px;
+}
+.education-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.education-container p {
+    font-size: 15px;
+    border-bottom: 1px solid #000;
+    padding: 10px;
+}
+.span {
+    font-size: 10px;
+}
+
+@media screen and (min-width: 768px) {
+    .education-container p {
+        font-size: 20px;
+    }
+    .span {
+        font-size: 15px;
+    }
+}
+.link-to-github {
+    text-decoration: none;
+    color: white;
+    background-color: #0084ff;
+    padding: 5px;
+    border-radius: 10px;
+
+}
+.live-server-link {
+text-decoration: none;
+    color: white;
+    background-color: #0084ff;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+@media screen and (max-width: 768px) {
+    .education-paragraph {
+        font-size: 15px;
+    }
+    .portfolio-heading {
+        font-size: 13px;
+    }
+    .anchor-el {
+        font-size: 13px;
+    }
+    .logo-image {
+        height: 20px;
+        width: 20px;
+    }
+    .skill-cards {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .projects {
+        flex-direction: column;
+    }
+    .project-cards {
+        height: auto;
+    }
+    .education-container p {
+        font-size: 13px;
+        font-family: "Roboto";
+    }
+}
